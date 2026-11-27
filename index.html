@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rona Jane T. Lotino | IT Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0d0a14;
+            color: #f5f0ff;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #151020;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #302344;
+        }
+
+        .logo {
+            color: #c9a8ff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #e5d6ff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #b58aff;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(135deg, #0d0a14, #211332, #100c19);
+        }
+
+        .hero .tag {
+            color: #c9a8ff;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #c9a8ff;
+        }
+
+        .hero p {
+            color: #c5bad8;
+            max-width: 600px;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #9b70e8;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #b58aff;
+            transform: translateY(-3px);
+        }
+
+        .section-title {
+            color: #c9a8ff;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .section-description {
+            color: #b8abc9;
+            margin-bottom: 30px;
+        }
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IT portfolio of Rona Jane T. Lotino, BS Information Technology student at City College of Calamba.">
+  <title>Rona Jane T. Lotino | IT Portfolio</title>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--black:#100d18;--purple:#7950c8;--lilac:#d9c7f5;--lilac-light:#f4effc;--white:#fff;--muted:#70677d;--line:#e7def2}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--black);font-family:'DM Sans',sans-serif;line-height:1.7}
+.topbar{min-height:76px;padding:18px 8%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);z-index:5}
+.logo{font-family:'Space Grotesk';font-size:1.4rem;font-weight:700;text-decoration:none;color:var(--black);letter-spacing:1px}.logo span{color:var(--purple)}
+nav{display:flex;gap:25px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:.94rem}nav a:hover{color:var(--purple)}
+.hero{min-height:570px;padding:100px 8%;display:flex;align-items:center;justify-content:space-between;gap:40px;background:linear-gradient(120deg,#100d18 0%,#211637 58%,#4d3475 100%);color:white}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:2px;color:var(--purple);margin:0 0 12px}.hero .eyebrow{color:var(--lilac)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.2}h1{font-size:clamp(2.8rem,6.5vw,5rem);margin:0 0 20px}h1 span{color:var(--lilac)}h2{font-size:2.35rem;margin:0 0 24px}h3{margin:0 0 12px}
+.intro{font-size:1.15rem;color:#e5ddef;max-width:650px;margin-bottom:30px}
+.button{display:inline-block;background:var(--lilac);color:var(--black);padding:12px 22px;border-radius:9px;text-decoration:none;font-weight:700}
+.section{padding:85px 8%;max-width:1300px;margin:auto}.section>p:not(.eyebrow):not(.hint){max-width:880px;color:var(--muted)}
+.tinted{max-width:none;background:var(--lilac-light)}.tinted>*{max-width:1080px;margin-left:auto;margin-right:auto}
+.skill-grid,.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.skill{background:white;border:1px solid var(--line);border-radius:15px;padding:25px}.skill ul{padding-left:20px;margin-bottom:0;color:var(--muted)}.skill li{padding:4px 0}
+.project{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white;box-shadow:0 10px 30px #24143d0c}
+.project-visual{height:155px;padding:22px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Space Grotesk';color:white}.number{font-size:2.3rem;font-weight:700}.tag{font-size:.76rem;letter-spacing:2px;font-weight:700}.inventory{background:linear-gradient(135deg,#211637,#7950c8)}.portfolio{background:linear-gradient(135deg,#8a65ca,#d9c7f5);color:#171020}
+.project-body{padding:25px}.project-body p{color:var(--muted)}.tools,.project-link{font-size:.92rem}.project-link{overflow-wrap:anywhere}
+.hint{font-size:.86rem;color:#765a9d;margin-top:20px}
+.contact{background:var(--black);max-width:none;text-align:center;color:white}.contact .eyebrow{color:var(--lilac)}.contact p{margin-left:auto;margin-right:auto;color:#d7cde3}.email{color:var(--lilac);font-weight:700;font-size:1.15rem}
+footer{text-align:center;padding:25px;background:#0b0910;color:#cfc5da;font-size:.88rem}
+@media(max-width:760px){.topbar{align-items:flex-start;flex-direction:column;padding:15px 6%}nav{gap:15px}.hero{padding:75px 6%;min-height:auto}.section{padding:65px 6%}.skill-grid,.project-grid{grid-template-columns:1fr}}
+
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#home">RJL<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">2ND YEAR BS INFORMATION TECHNOLOGY STUDENT</p>
+      <h1>Hello, I'm <span>Rona Jane T. Lotino.</span></h1>
+      <p class="intro">I’m an Information Technology student at City College of Calamba. I enjoy learning about technology, building practical digital solutions, and improving my skills through hands-on projects.</p>
+      <a class="button" href="#projects">Explore my projects</a>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2>About Me</h2>
+      <p>Hi! I'm <strong>Rona Jane T. Lotino</strong>, a 2nd Year Bachelor of Science in Information Technology student at <strong>City College of Calamba</strong>. I am interested in information technology, web development, computer applications, and digital design. I enjoy exploring new tools, learning how technology works, and applying what I learn to useful projects. My goal is to continue developing my technical and creative abilities as I prepare for a career in IT.</p>
+    </section>
+
+    <section id="skills" class="section tinted">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2>My Skills</h2>
+      <div class="skill-grid">
+        <article class="skill">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>HTML and CSS (beginner)</li>
+            <li>Basic JavaScript</li>
+            <li>Microsoft Word, Excel, and PowerPoint</li>
+            <li>Basic computer troubleshooting</li>
+          </ul>
+        </article>
+        <article class="skill">
+          <h3>Design & Personal Skills</h3>
+          <ul>
+            <li>Canva and basic graphic design</li>
+            <li>Basic website layout and design</li>
+            <li>Creativity and problem-solving</li>
+            <li>Teamwork and communication</li>
+          </ul>
+        </article>
+      </div>
+      <p class="hint">Update this list as you learn new tools and skills. Keep only the skills you can confidently discuss or demonstrate.</p>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow">MY WORK</p>
+      <h2>My Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-visual inventory"><span class="number">01</span><span class="tag">SPREADSHEET</span></div>
+          <div class="project-body">
+            <h3>Computer Equipment Inventory Tracker</h3>
+            <p>A sample inventory spreadsheet concept for organizing computer equipment such as laptops and monitors. The tracker can record item names, quantities, identification details, and equipment condition to make inventory records easier to maintain.</p>
+            <p class="tools"><strong>Tools:</strong> Microsoft Excel</p>
+            <p class="project-link"><strong>Screenshot / link:</strong> Add a screenshot of your actual spreadsheet or a link to your project here.</p>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-visual portfolio"><span class="number">02</span><span class="tag">WEB DEVELOPMENT</span></div>
+          <div class="project-body">
+            <h3>Personal IT Portfolio Website</h3>
+            <p>A responsive portfolio website created to introduce me, present my technical and design skills, showcase projects, and provide contact information. The layout is designed to be simple and accessible on desktop and mobile devices.</p>
+            <p class="tools"><strong>Tools:</strong> HTML, CSS, JavaScript, GitHub Pages</p>
+            <p class="project-link"><strong>Screenshot / link:</strong> Add a screenshot after publishing, or use your live portfolio URL.</p>
+          </div>
+        </article>
+      </div>
+      <p class="hint">These are starter project descriptions. Make sure they accurately represent work you have completed, and add at least one real screenshot or working link for each project before submitting.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Contact Me</h2>
+      <p>Thank you for visiting my portfolio. Feel free to contact me through my school email.</p>
+      <a class="email" href="mailto:rtlotino@ccc.edu.ph">rtlotino@ccc.edu.ph</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Rona Jane T. Lotino · IT Portfolio</footer>
+  <script>
+document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
